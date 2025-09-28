@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHub - Your Personal Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <span>BookHub</span>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search books, authors, categories...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <button class="sign-in-btn">
+                        <i class="fas fa-user"></i>
+                        <span>Sign In</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#blogs" class="nav-link">Blogs</a></li>
+                <li><a href="#library" class="nav-link">My Library</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>UP TO 70% OFF</h1>
+                    <p>Discover amazing books at incredible prices. Expand your personal library with our curated collection of bestsellers and classics.</p>
+                    <button class="cta-button">Shop Now</button>
+                </div>
+                <div class="hero-image">
+                    <div class="book-rotation">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Book 1" class="rotating-book">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Book 2" class="rotating-book">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Book 3" class="rotating-book">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Featured Books</h2>
+            <div class="features-container">
+                <div class="featured-books-scroll">
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Book 1">
+                        </div>
+                        <div class="book-info">
+                            <h3>The Great Novel</h3>
+                            <p class="book-author">by John Author</p>
+                            <p class="book-price">$14.99</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Book 2">
+                        </div>
+                        <div class="book-info">
+                            <h3>Science Wonders</h3>
+                            <p class="book-author">by Jane Writer</p>
+                            <p class="book-price">$12.99</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Book 3">
+                        </div>
+                        <div class="book-info">
+                            <h3>History Unveiled</h3>
+                            <p class="book-author">by Alex Historian</p>
+                            <p class="book-price">$16.99</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Book 4">
+                        </div>
+                        <div class="book-info">
+                            <h3>Fantasy World</h3>
+                            <p class="book-author">by Sarah Dreamer</p>
+                            <p class="book-price">$13.99</p>
+                        </div>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-image">
+                            <img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Book 5">
+                        </div>
+                        <div class="book-info">
+                            <h3>Mystery Solved</h3>
+                            <p class="book-author">by Mike Detective</p>
+                            <p class="book-price">$15.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals" class="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">New Arrivals</h2>
+            <div class="arrivals-container">
+                <div class="arrivals-scroll">
+                    <div class="arrival-card">
+                        <div class="arrival-image">
+                            <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="New Arrival 1">
+                            <span class="new-badge">NEW</span>
+                        </div>
+                        <div class="arrival-info">
+                            <h3>Latest Bestseller</h3>
+                            <p>Just released this month</p>
+                        </div>
+                    </div>
+                    <div class="arrival-card">
+                        <div class="arrival-image">
+                            <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="New Arrival 2">
+                            <span class="new-badge">NEW</span>
+                        </div>
+                        <div class="arrival-info">
+                            <h3>Award Winner</h3>
+                            <p>2023 Book of the Year</p>
+                        </div>
+                    </div>
+                    <div class="arrival-card">
+                        <div class="arrival-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="New Arrival 3">
+                            <span class="new-badge">NEW</span>
+                        </div>
+                        <div class="arrival-info">
+                            <h3>Editor's Choice</h3>
+                            <p>Critically acclaimed</p>
+                        </div>
+                    </div>
+                    <div class="arrival-card">
+                        <div class="arrival-image">
+                            <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="New Arrival 4">
+                            <span class="new-badge">NEW</span>
+                        </div>
+                        <div class="arrival-info">
+                            <h3>Author's Latest</h3>
+                            <p>From the bestselling author</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-container">
+                <div class="reviews-scroll">
+                    <div class="review-card">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Reviewer 1">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"This book changed my perspective on life. Absolutely brilliant writing and storytelling!"</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Reviewer 2">
+                            <div>
+                                <h4>Michael Brown</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"A captivating read from start to finish. Couldn't put it down!"</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="reviewer-info">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Reviewer 3">
+                            <div>
+                                <h4>Emily Davis</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"The character development was exceptional. Highly recommend to all book lovers."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section id="blogs" class="blogs">
+        <div class="container">
+            <h2 class="section-title">Latest Blogs</h2>
+            <div class="blogs-container">
+                <div class="blogs-scroll">
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blog 1">
+                        </div>
+                        <div class="blog-info">
+                            <h3>10 Books You Must Read This Year</h3>
+                            <p>Discover our curated list of must-read books that will expand your horizons.</p>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blog 2">
+                        </div>
+                        <div class="blog-info">
+                            <h3>The Art of Building a Personal Library</h3>
+                            <p>Learn how to create a personal library that reflects your tastes and interests.</p>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blog 3">
+                        </div>
+                        <div class="blog-info">
+                            <h3>How Reading Changes Your Brain</h3>
+                            <p>Explore the scientific benefits of reading and how it impacts your cognitive functions.</p>
+                            <a href="#">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Library Management Section -->
+    <section id="library" class="library">
+        <div class="container">
+            <h2 class="section-title">My Personal Library</h2>
+            <div class="library-management">
+                <div class="library-controls">
+                    <div class="search-filter">
+                        <input type="text" id="library-search" placeholder="Search your library...">
+                        <select id="category-filter">
+                            <option value="all">All Categories</option>
+                            <option value="Fiction">Fiction</option>
+                            <option value="Non-Fiction">Non-Fiction</option>
+                            <option value="Science">Science</option>
+                            <option value="History">History</option>
+                            <option value="Biography">Biography</option>
+                        </select>
+                        <button id="add-book-btn">Add New Book</button>
+                    </div>
+                </div>
+                <div class="library-stats">
+                    <div class="stat-card">
+                        <h3>Total Books</h3>
+                        <p id="total-books">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Available</h3>
+                        <p id="available-books">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Borrowed</h3>
+                        <p id="borrowed-books">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Categories</h3>
+                        <p id="total-categories">0</p>
+                    </div>
+                </div>
+                <div class="books-grid" id="books-grid">
+                    <!-- Books will be dynamically added here -->
+                </div>
+                <div class="borrowing-history">
+                    <h3>Borrowing History</h3>
+                    <div id="history-list">
+                        <!-- History will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Book Modal -->
+    <div id="add-book-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Add New Book to Library</h2>
+            <form id="add-book-form">
+                <div class="form-group">
+                    <label for="book-title">Title</label>
+                    <input type="text" id="book-title" required>
+                </div>
+                <div class="form-group">
+                    <label for="book-author">Author</label>
+                    <input type="text" id="book-author" required>
+                </div>
+                <div class="form-group">
+                    <label for="book-category">Category</label>
+                    <select id="book-category" required>
+                        <option value="Fiction">Fiction</option>
+                        <option value="Non-Fiction">Non-Fiction</option>
+                        <option value="Science">Science</option>
+                        <option value="History">History</option>
+                        <option value="Biography">Biography</option>
+                        <option value="Technology">Technology</option>
+                        <option value="Self-Help">Self-Help</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="book-isbn">ISBN (optional)</label>
+                    <input type="text" id="book-isbn">
+                </div>
+                <div class="form-group">
+                    <label for="book-year">Publication Year</label>
+                    <input type="number" id="book-year" min="1000" max="2023">
+                </div>
+                <div class="form-actions">
+                    <button type="submit">Add Book</button>
+                    <button type="button" id="cancel-add">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Book Details Modal -->
+    <div id="book-details-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="book-details">
+                <!-- Book details will be dynamically added here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BookHub</h3>
+                    <p>Your personal library management solution. Organize, track, and explore your book collection.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#library">My Library</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@bookhub.com</p>
+                    <p>Phone: (123) 456-7890</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BookHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
